@@ -4,15 +4,15 @@ Welcome to the brownscripts wiki!
 
 [Installing Anaconda on Oscar](https://github.com/jpober/brownscripts/blob/master/jtb/oscar_conda_install.txt)
 
-   For users unfamiliar with the installation of Anaconda, instructions for installation on your personal Oscar account are available.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For users unfamiliar with the installation of Anaconda, instructions for installation on your personal Oscar account are available.
 
 [Interferometric Radio Data Tutorial](https://github.com/jpober/brownscripts/blob/master/notebooks/HandlingDataExample.ipynb)
 
-   Demo for reading interferometry data using [pyuvdata](https://github.com/HERA-Team/pyuvdata), extracting use specified baseline visibilities, and writing visibilities to a miriad file.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Demo for reading interferometry data using [pyuvdata](https://github.com/HERA-Team/pyuvdata), extracting use specified baseline visibilities, and writing visibilities to a miriad file.
 
 [Git Tutorial](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 
-   Introduction to Git useable via the command line.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Introduction to Git useable via the command line.
 
 NRAO lessons
 
